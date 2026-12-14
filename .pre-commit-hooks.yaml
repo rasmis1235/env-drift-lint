@@ -1,0 +1,7 @@
+- id: env-drift-lint
+  name: env-drift-lint
+  description: Check code and workflows against .env.example for environment variable drift
+  entry: env-drift-lint
+  language: python
+  pass_filenames: false
+  always_run: true

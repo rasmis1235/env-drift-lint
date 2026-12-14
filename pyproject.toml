@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "env-drift-lint"
+version = "0.1.0"
+description = "Zero-dependency static AST, JS/TS, Docker Compose, and GitHub Actions scanner detecting environment variable drift against .env.example files."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rasmi Ranjan Sahoo" },
+]
+keywords = [
+    "env",
+    "dotenv",
+    "env-example",
+    "drift",
+    "linter",
+    "ast",
+    "github-actions",
+    "docker-compose",
+    "ci",
+    "pre-commit",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rasmis1235/env-drift-lint"
+Repository = "https://github.com/rasmis1235/env-drift-lint"
+Issues = "https://github.com/rasmis1235/env-drift-lint/issues"
+
+[project.scripts]
+env-drift-lint = "env_drift_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
